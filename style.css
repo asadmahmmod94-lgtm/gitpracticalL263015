@@ -3,3 +3,5 @@ h1 { color: blue; }
 p { font-size: 16px; }
 button { padding: 10px; }
 input { margin: 5px; }
+a { color: green; }
+div { border: 1px solid black; }
